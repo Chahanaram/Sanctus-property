@@ -1,0 +1,39 @@
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 2px;
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: currentColor;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.blink-underline {
+  width: 0;
+  height: 4px;
+  /* background-color: #18cdfa; */
+  animation: growLine 1s forwards infinite alternate;
+}
+
+@keyframes growLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
